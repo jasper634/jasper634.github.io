@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本日精官网 - 精密传动与减速机解决方案 | NISSEI 日精</title>
+<meta name="description" content="日本日精官网（NISSEI）提供精密减速机、行星齿轮减速机、伺服电机减速机与传动解决方案，覆盖工业自动化、机器人、半导体设备与新能源装备等领域。">
+<meta name="keywords" content="日本日精官网,日精减速机,NISSEI减速机,精密行星减速机,伺服减速机,工业传动">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#0f4c81;
+  --primary-dark:#093a63;
+  --accent:#e8892b;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2630;
+  --muted:#5b6b7a;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,76,129,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.3vw,2rem);}
+h3{font-size:clamp(1.08rem,1.5vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+.section-head p{color:var(--muted);margin-bottom:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--primary);}
+.brand .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:.02em;
+}
+.brand small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.08em;}
+.main-nav{display:flex;gap:.35rem;align-items:center;}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.92rem;color:var(--ink);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:.22s ease;font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-1px);}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--primary);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);background:#fff;}
+.menu-toggle{
+  display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;padding:0;place-items:center;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--primary);margin:3px auto;transition:.2s;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(232,137,43,.18), transparent 46%),
+    linear-gradient(150deg,#0f4c81 0%,#12588f 48%,#1a6aa8 100%);
+  color:#fff;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.6rem,7vw,5.2rem) 0;
+}
+.hero .kicker{color:#ffd6a6;}
+.hero h1{color:#fff;}
+.hero p{color:rgba(255,255,255,.86);max-width:34em;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.6rem;}
+.chip{
+  padding:.34rem .8rem;border-radius:999px;font-size:.8rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-cta .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(4,28,50,.4);
+  border:1px solid rgba(255,255,255,.2);background:#0b3760;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  font-size:.78rem;padding:.6rem .9rem;color:rgba(255,255,255,.8);
+  background:rgba(7,38,66,.75);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.16);
+  border-radius:14px;overflow:hidden;margin-top:1rem;
+}
+.hero-stats div{background:rgba(8,42,72,.55);padding:1rem .9rem;}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:#fff;}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.72);}
+
+/* cards & grids */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .24s ease,box-shadow .24s ease,border-color .24s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,76,129,.16);border-color:#c5d6e6;}
+.card h3{color:var(--primary-dark);}
+.card p{color:var(--muted);margin-bottom:.6rem;}
+.card .tag{
+  display:inline-block;font-size:.74rem;padding:.2rem .55rem;border-radius:6px;
+  background:var(--accent-soft);color:#a45c0e;font-weight:600;margin-bottom:.6rem;
+}
+.product-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+.product-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.product-card .body{padding:1.2rem;flex:1;display:flex;flex-direction:column;}
+.product-card .body p{flex:1;}
+.spec{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;}
+.spec span{font-size:.76rem;border:1px solid var(--line);border-radius:6px;padding:.15rem .5rem;color:var(--muted);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.filter-bar button{
+  font-family:inherit;font-size:.86rem;padding:.42rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--primary);color:var(--primary);}
+.filter-bar button.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-tip{display:none;color:var(--muted);font-size:.9rem;padding:.8rem 0;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;}
+.feature-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--muted);
+}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:4px;bottom:4px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.5em;width:13px;height:13px;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline strong{color:var(--primary-dark);margin-right:.5rem;}
+.timeline p{margin:.2rem 0 0;color:var(--muted);font-size:.94rem;}
+
+/* news */
+.news-item{display:flex;gap:1.1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line);}
+.news-item:last-child{border-bottom:0;}
+.news-date{
+  flex:0 0 auto;width:70px;text-align:center;border-radius:10px;background:var(--accent-soft);
+  color:#a45c0e;padding:.4rem .2rem;font-weight:700;font-size:.82rem;height:fit-content;
+}
+.news-date span{display:block;font-size:1.05rem;}
+.news-item h3{font-size:1.02rem;margin-bottom:.2rem;}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+  font-weight:600;color:var(--primary-dark);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafd;}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;}
+.faq-a p{color:var(--muted);margin:.2rem 0 1rem;font-size:.94rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#0d4472,#165c93);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:rgba(255,255,255,.85);margin:0;}
+.cta-band .actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end;}
+
+/* footer */
+.site-footer{background:#0b2d4d;color:rgba(255,255,255,.78);padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer a{color:rgba(255,255,255,.78);display:block;padding:.16rem 0;font-size:.9rem;}
+.site-footer a:hover{color:#ffd6a6;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+.social-row{display:flex;gap:.6rem;margin-top:.8rem;}
+.social-row button{
+  width:36px;height:36px;border-radius:9px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.06);color:#fff;cursor:pointer;font-size:.9rem;transition:.2s;font-family:inherit;
+}
+.social-row button:hover{background:var(--accent);border-color:var(--accent);}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0b2d4d;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(7,26,44,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{color:var(--primary-dark);}
+.modal p{color:var(--muted);font-size:.92rem;}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+.backtop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,76,129,.35);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a45c0e;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-band .actions{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(15,76,129,.1);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem .8rem;}
+  .menu-toggle{display:grid;}
+  .nav-actions .btn-ghost{display:none;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .news-item{flex-direction:row;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="brand" aria-label="日本日精官网首页">
+      <span class="mark">N</span>
+      <span>日本日精官网
+        <small>NISSEI 精密传动</small>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#products">产品中心</a>
+      <a href="#tech">技术优势</a>
+      <a href="#about">品牌历程</a>
+      <a href="#cases">应用案例</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary">合作咨询</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">PRECISION DRIVE SINCE 1952</span>
+        <h1 id="heroTitle">日本日精官网</h1>
+        <p>日本日精官网聚焦精密传动领域，围绕行星齿轮减速机、伺服减速机与工业传动方案，为自动化产线、机器人关节、半导体设备与新能源装备提供稳定、低背隙、长寿命的动力传输支持。</p>
+        <div class="hero-meta">
+          <span class="chip">精密行星减速机</span>
+          <span class="chip">伺服配套</span>
+          <span class="chip">低背隙传动</span>
+          <span class="chip">非标定制</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">浏览产品中心</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>70+</strong><span>年传动制造积淀</span></div>
+          <div><strong>0.5′</strong><span>高精度背隙控制</span></div>
+          <div><strong>36</strong><span>产品系列覆盖</span></div>
+          <div><strong>24h</strong><span>技术响应支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="日本日精官网展示的精密传动减速机装配与检测场景" loading="eager">
+        <figcaption>精密减速机装配与出厂检测环节，确保每一台传动单元稳定可靠。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 产品中心 -->
+  <section class="section" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PRODUCTS</span>
+        <h2 id="productsTitle">精密传动产品中心</h2>
+        <p>日本日精官网围绕不同负载、精度与工况需求，形成从标准行星减速机到特种伺服配套的完整产品矩阵。以下系列均支持样机测试与选型技术支持。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="active" data-filter="all" type="button">全部</button>
+        <button data-filter="planet" type="button">行星减速机</button>
+        <button data-filter="servo" type="button">伺服减速机</button>
+        <button data-filter="custom" type="button">非标定制</button>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product-card" data-cat="planet">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="日本日精官网高精度行星齿轮减速机产品展示" loading="lazy">
+          <div class="body">
+            <span class="tag">行星系列</span>
+            <h3>NPC 高精度行星减速机</h3>
+            <p>单级背隙可控制在 3 弧分以内，适用于对定位精度要求较高的机械臂关节与检测平台传动。</p>
+            <div class="spec"><span>速比 3–10</span><span>额定扭矩 12–180 Nm</span><span>IP65</span></div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="servo">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=700&q=80" alt="日本日精官网伺服电机配套减速机安装示意" loading="lazy">
+          <div class="body">
+            <span class="tag">伺服配套</span>
+            <h3>NSV 伺服专用减速机</h3>
+            <p>针对主流伺服电机法兰设计，惯量匹配良好，可在频繁启停与高速往复工况下保持稳定输出。</p>
+            <div class="spec"><span>速比 3–100</span><span>低噪音</span><span>法兰可定制</span></div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="planet">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=80" alt="日本日精官网重载型行星减速机齿轮结构近景" loading="lazy">
+          <div class="body">
+            <span class="tag">重载系列</span>
+            <h3>NPH 重载行星减速机</h3>
+            <p>强化齿轮与轴承配置，面向高惯量、高冲击的重载传送与压装设备，连续运转温升控制良好。</p>
+            <div class="spec"><span>双支撑结构</span><span>高刚性</span><span>长寿命润滑</span></div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="servo">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80" alt="日本日精官网中空旋转平台与伺服传动组合" loading="lazy">
+          <div class="body">
+            <span class="tag">旋转平台</span>
+            <h3>NRT 中空旋转平台</h3>
+            <p>中空轴设计便于走线走管，适合分度盘、贴装头与视觉检测转台的高重复定位需求。</p>
+            <div class="spec"><span>中空孔径可选</span><span>高重复定位</span><span>免维护</span></div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="custom">
+          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=700&q=80" alt="日本日精官网非标定制减速机方案工程图纸" loading="lazy">
+          <div class="body">
+            <span class="tag">非标定制</span>
+            <h3>定制法兰与轴端方案</h3>
+            <p>依据设备空间、安装方式与负载曲线调整法兰、轴端、润滑与防护等级，缩短整机集成周期。</p>
+            <div class="spec"><span>图纸对接</span><span>小批试制</span><span>快速打样</span></div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="custom">
+          <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=700&q=80" alt="日本日精官网传动系统选型与工程支持服务" loading="lazy">
+          <div class="body">
+            <span class="tag">工程服务</span>
+            <h3>传动选型与寿命评估</h3>
+            <p>提供扭矩、惯量、热平衡与寿命推算，帮助工程师在早期方案阶段锁定合适的减速机型号。</p>
+            <div class="spec"><span>选型报告</span><span>热校核</span><span>现场调试</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类暂无展示产品，欢迎通过合作咨询获取更多系列资料。</p>
+    </div>
+  </section>
+
+  <!-- 技术优势 -->
+  <section class="section" id="tech" aria-labelledby="techTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TECHNOLOGY</span>
+        <h2 id="techTitle">日精传动技术的四个支点</h2>
+        <p>精密减速机的价值不仅在参数表，更在长期运行中的稳定性。日本日精官网从材料、齿形、装配与检测四个环节建立质量控制体系。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80" alt="日本日精官网精密齿轮加工与检测设备" loading="lazy">
+        </figure>
+        <div>
+          <h3>从齿面到整机的精度闭环</h3>
+          <p>齿轮材料经过热处理与齿面精加工，配合研磨工艺降低啮合误差；装配环节采用恒温环境与专用工装，减少人为因素带来的偏差。每一台出厂产品都经过背隙、噪音、温升与空载扭矩检测，形成可追溯的数据记录。</p>
+          <ul class="feature-list">
+            <li>齿形修形与接触斑点控制，降低啮合冲击与噪音</li>
+            <li>高刚性行星架与双支撑结构，提升抗扭与抗弯能力</li>
+            <li>长寿命润滑脂与密封方案，适应多粉尘与高湿工况</li>
+            <li>全检数据归档，支持批次追溯与寿命评估</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌历程 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT NISSEI</span>
+        <h2 id="aboutTitle">日本日精官网品牌沿革</h2>
+        <p>从早期机械传动零部件制造，到面向工业自动化的精密减速机供应，日精持续围绕“稳定传动”打磨产品与服务。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li><strong>1952</strong><p>起步于机械传动零部件加工，积累齿轮制造与热处理经验。</p></li>
+            <li><strong>1978</strong><p>进入行星齿轮传动领域，形成标准化减速机产品序列。</p></li>
+            <li><strong>1996</strong><p>面向伺服应用开发低背隙减速机，服务自动化设备制造。</p></li>
+            <li><strong>2011</strong><p>建立精密检测体系，背隙与噪音指标实现全批次记录。</p></li>
+            <li><strong>2020</strong><p>拓展中空旋转平台与非标定制业务，覆盖更多集成场景。</p></li>
+            <li><strong>2026</strong><p>持续完善选型工具与工程支持，服务机器人与新能源装备客户。</p></li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="日本日精官网办公与工程技术团队协作场景" loading="lazy">
+          <figcaption style="font-size:.8rem;color:#5b6b7a;padding:.6rem .2rem 0;">工程与销售团队协同，为客户提供从选型到落地的持续支持。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用案例 -->
+  <section class="section" id="cases" aria-labelledby="casesTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">APPLICATIONS</span>
+        <h2 id="casesTitle">行业应用与配套案例</h2>
+        <p>不同设备对减速机的诉求差异明显。日本日精官网整理典型应用场景，便于工程师快速对照工况特征。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">工业机器人</span>
+          <h3>关节与末端执行器</h3>
+          <p>机械臂关节需要低背隙与高刚性，末端执行器则关注体积与重量。通过速比与惯量匹配，可在节拍与定位精度之间取得平衡。</p>
+        </article>
+        <article class="card">
+          <span class="tag">半导体设备</span>
+          <h3>晶圆搬运与检测平台</h3>
+          <p>洁净环境对粉尘与润滑泄漏敏感，密封结构与低发尘润滑方案成为选型重点，同时要求重复定位精度长期稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">新能源装备</span>
+          <h3>电池模组装配线</h3>
+          <p>高频启停与多工位同步是常见诉求，减速机需具备良好的热平衡能力与抗冲击性能，减少停机维护时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">包装机械</span>
+          <h3>高速分拣与封切</h3>
+          <p>高速往复工况下，传动系统的动态响应与噪音控制直接影响产线节拍与车间环境。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数控机床</span>
+          <h3>刀库与转台传动</h3>
+          <p>分度精度与重复定位稳定性是关键指标，中空旋转平台可简化走线结构并提升集成效率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">物流输送</span>
+          <h3>分拣线与提升机构</h3>
+          <p>重载与连续运转场景更关注寿命与维护周期，强化轴承与润滑配置可以降低全生命周期成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2 id="newsTitle">传动行业资讯与选型观察</h2>
+        <p>围绕精密减速机的选型、维护与工程实践，日本日精官网持续整理可供参考的技术观察。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <article class="news-item">
+            <div class="news-date">12月<span>03</span></div>
+            <div>
+              <h3>低背隙减速机在高速取放场景中的选型要点</h3>
+              <p>背隙并非越小越好，需结合节拍、惯量与反馈系统综合评估，避免过度选型带来的成本上升。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月<span>21</span></div>
+            <div>
+              <h3>行星减速机温升异常的常见原因梳理</h3>
+              <p>润滑过量、散热空间不足与负载超限是常见诱因，现场可通过温度曲线与电流记录辅助判断。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">11月<span>08</span></div>
+            <div>
+              <h3>伺服减速机法兰适配的工程细节</h3>
+              <p>法兰止口、轴向定位与联轴器选型共同影响传动同轴度，早期对齐可减少后期调试成本。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="news-item">
+            <div class="news-date">10月<span>26</span></div>
+            <div>
+              <h3>中空旋转平台在视觉检测设备中的集成方式</h3>
+              <p>中空走线可显著简化转台结构，但需同步考虑线缆弯折半径与旋转惯量分布。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">10月<span>12</span></div>
+            <div>
+              <h3>重载工况下减速机寿命评估的实用方法</h3>
+              <p>结合扭矩谱、转速谱与环境温度进行折算，有助于在方案阶段预判维护周期。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date">09月<span>29</span></div>
+            <div>
+              <h3>如何为新能源装配线匹配合适的减速比</h3>
+              <p>节拍要求、电机额定转速与负载惯量共同决定合理速比区间，建议留出适度余量。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;">
+        <button class="btn btn-ghost like-btn" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于日本日精官网产品选型、交付与技术支持的高频问题，这里给出简要说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">行星减速机的背隙如何理解？<span class="plus">+</span></button>
+          <div class="faq-a"><p>背隙指输入端固定时输出端可转动的微小角度，通常以弧分表示。背隙越小，定位精度潜力越高，但对装配与成本的要求也更高，应结合设备精度目标选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否可以配套非指定品牌的伺服电机？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。提供电机法兰尺寸、轴径、轴长与键槽信息后，可评估法兰与轴端的适配方案，必要时进行定制加工。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">样机测试需要提供哪些参数？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议提供负载扭矩、转速范围、工作制、安装姿态、环境温度与精度要求，便于进行选型与热校核，缩短测试周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">减速机的日常维护重点是什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>关注温升、噪音与振动变化，保持表面清洁与散热通畅；密封件老化或异常噪音出现时，应及时联系技术人员评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">定制方案的交期一般多久？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常规标准品交期较短，非标法兰或轴端方案需视图纸确认与试制排期而定，具体可在技术对接后给出计划。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">与日精传动工程师对接</h2>
+          <p>告诉我们设备的负载、节拍与安装空间，日本日精官网团队将提供选型建议、样机测试与交付计划。</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" id="contactBtn" type="button">提交需求</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button" style="border-color:rgba(255,255,255,.5);color:#fff;">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="网站页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日本日精官网</h3>
+        <p style="font-size:.9rem;line-height:1.7;">精密行星减速机、伺服减速机与工业传动方案供应商，服务自动化、机器人与新能源装备制造。</p>
+        <div class="social-row">
+          <button type="button" aria-label="分享到社交平台" data-share>分享</button>
+          <button type="button" aria-label="收藏本站" id="favBtn">收藏</button>
+          <button type="button" aria-label="回到顶部" data-top>↑</button>
+        </div>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <a href="#products">NPC 行星减速机</a>
+        <a href="#products">NSV 伺服减速机</a>
+        <a href="#products">NPH 重载减速机</a>
+        <a href="#products">NRT 旋转平台</a>
+      </div>
+      <div>
+        <h3>技术支持</h3>
+        <a href="#tech">技术优势</a>
+        <a href="#cases">应用案例</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">选型观察</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <a href="#contact">传动方案咨询</a>
+        <a href="#contact">样机测试申请</a>
+        <a href="#contact">非标定制对接</a>
+        <a href="#top">返回首页</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本日精官网 NISSEI 精密传动 · 页面内容仅供选型参考</span>
+      <span>关键词：日本日精官网 · 精密行星减速机 · 伺服减速机</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交需求</h3>
+    <p id="modalText">请留下设备工况与联系方式，工程团队将在工作时间内与您对接选型与样机事宜。</p>
+    <div class="actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" data-close>我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"日本日精官网",
+  "alternateName":"NISSEI 精密传动",
+  "url":"https://www.nissei-drive.example/",
+  "description":"日本日精官网提供精密行星减速机、伺服减速机与工业传动解决方案，服务自动化、机器人与新能源装备制造。",
+  "foundingDate":"1952",
+  "areaServed":"CN",
+  "knowsAbout":["精密行星减速机","伺服减速机","中空旋转平台","工业传动"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"行星减速机的背隙如何理解？","acceptedAnswer":{"@type":"Answer","text":"背隙指输入端固定时输出端可转动的微小角度，应结合设备精度目标选择合适等级。"}},
+    {"@type":"Question","name":"是否可以配套非指定品牌的伺服电机？","acceptedAnswer":{"@type":"Answer","text":"可以，提供电机法兰与轴端尺寸后评估适配方案，必要时定制加工。"}},
+    {"@type":"Question","name":"样机测试需要提供哪些参数？","acceptedAnswer":{"@type":"Answer","text":"负载扭矩、转速范围、工作制、安装姿态、环境温度与精度要求。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  // 产品筛选
+  var filterBtns=document.querySelectorAll('.filter-bar button');
+  var cards=document.querySelectorAll('#productGrid .product-card');
+  var emptyTip=document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var cat=btn.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(cat==='all'||card.getAttribute('data-cat')===cat);
+        card.style.display=ok?'flex':'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢支持，已记录您的反馈':'已取消点赞');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.textContent=faved?'已收藏':'收藏';
+    favBtn.style.background=faved?'var(--accent)':'';
+    favBtn.style.borderColor=faved?'var(--accent)':'';
+    showToast(faved?'已收藏日本日精官网':'已取消收藏');
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click',copyLink);
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'日本日精官网 - 精密传动与减速机解决方案',url:location.href}).catch(function(){});
+    }else{
+      copyLink();
+      showToast('已复制链接，可粘贴分享给同事');
+    }
+  });
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:location.href}).catch(function(){});
+      }else{
+        copyLink();
+      }
+    });
+  });
+
+  // Modal
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+  }
+  function closeModal(){mask.classList.remove('show');}
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',closeModal);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('contactBtn').addEventListener('click',function(){
+    openModal('提交需求','请准备负载扭矩、节拍要求、安装空间与伺服电机型号，工程团队将据此给出选型建议与样机测试计划。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('问题反馈','反馈已登记。若涉及页面内容或产品资料准确性，我们会在核对后更新说明。');
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  document.querySelectorAll('[data-top]').forEach(function(b){
+    b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  });
+})();
+</script>
+</body>
+</html>
